@@ -18,6 +18,7 @@ globalThis.rules = {
     // ===== CUSTOM PROXY RULES START =====
     "freedidi.com": 0,
     "update.googleapis.com": 0,
+    "muse.ai": 0,
     "www.qichiyu.com": 0,
     "wp.gxnas.com": 0,
     "qichiyu.com": 0,
@@ -4529,4 +4530,4 @@ function FindProxyForURL(url, host) {
 
 	return globalThis.fallback;
 }
-// Last updated: 2026-12-15T11:48:30Z
+// Last updated: 2026-12-15T14:31:23Z
