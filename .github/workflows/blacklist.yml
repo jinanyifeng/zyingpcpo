@@ -63,6 +63,7 @@ jobs:
           custom_domains = [
               "freedidi.com",
               "update.googleapis.com",
+              "muse.ai",
               "www.qichiyu.com",
               "wp.gxnas.com",
               "qichiyu.com",
