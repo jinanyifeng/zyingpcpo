@@ -4530,4 +4530,4 @@ function FindProxyForURL(url, host) {
 
 	return globalThis.fallback;
 }
-// Last updated: 2026-12-16T22:28:51Z
+// Last updated: 2026-12-17T14:57:35Z
