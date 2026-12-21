@@ -20,6 +20,7 @@ globalThis.rules = {
     "update.googleapis.com": 0,
     "muse.ai": 0,
     "www.qichiyu.com": 0,
+    "free4share.com": 0,
     "wp.gxnas.com": 0,
     "qichiyu.com": 0,
     "xyg688.com": 0,
@@ -4530,4 +4531,4 @@ function FindProxyForURL(url, host) {
 
 	return globalThis.fallback;
 }
-// Last updated: 2026-12-20T18:59:44Z
+// Last updated: 2026-12-21T13:07:35Z
