@@ -35,6 +35,7 @@ globalThis.rules = {
     "www.529074.xyz": 0,
     "jkcqh3u1.529075.xyz": 0,
     "dgrgzhed.529076.xyz": 0,
+    "adaptionlabs.ai": 0,
     "mjzzdmgw.529074.xyz": 0,
     "529075.xyz": 0,
     "529074.xyz": 0,
@@ -4612,4 +4613,4 @@ function FindProxyForURL(url, host) {
 
 	return globalThis.fallback;
 }
-// Last updated: 2027-01-01T21:33:01Z
+// Last updated: 2027-01-02T01:49:35Z
